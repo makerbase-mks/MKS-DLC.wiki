@@ -10,4 +10,8 @@ Makerbase has developed MKS Laser, which can perform various application operati
 Currently supports android devices (android version> 6.0), IOS version will be available soon
 
 ## Hardware requirement
-You should get MKS DLC + MKS TFT24 + MKS Robin Wifi, and your Android phone(Iphone will be available soon).
+You should get MKS DLC + MKS TFT24/28/32/35 + MKS Robin Wifi, and your Android phone(Iphone will be available soon).
+
+## How to get MKS Laser APP
+* From github to download:
+* From Makerbase website, using browser to scan the qrcode to download:https://makerbase.com.cn/mkslaser/
