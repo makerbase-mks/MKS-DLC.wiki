@@ -15,8 +15,8 @@ Currently supports android devices (android version> 6.0), IOS version will be a
 3. Connect the MKS Robin Wifi to the MKS TFT24/28/32, using the socket of "WIFI"
 
 ## Get MKS Laser APP
-* From github to download:https://github.com/makerbase-mks/MKS-APP/tree/master/MKS%20Laser
-* From Makerbase website, using browser to scan the qrcode to download:https://makerbase.com.cn/mkslaser/
+* From github to download: https://github.com/makerbase-mks/MKS-APP/tree/master/MKS%20Laser
+* From Makerbase website, using browser to scan the qrcode to download: https://makerbase.com.cn/en/mkslaser/
 
 ## How to use
 1. Get ready for the hardware
