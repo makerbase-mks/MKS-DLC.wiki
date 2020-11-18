@@ -1,1 +1,0 @@
-[MKS Laser——Phone APP for MKS DLC](https://github.com/makerbase-mks/MKS-DLC/wiki/MKS-Laser%E2%80%94%E2%80%94Phone-APP-for-MKS-DLC)
