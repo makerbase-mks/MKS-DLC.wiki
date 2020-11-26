@@ -10,8 +10,8 @@ Makerbase has developed MKS Laser, which can perform various application operati
 Currently supports android devices (android version> 6.0), IOS version will be available soon
 
 ## Hardware requirement
-1. You should get MKS DLC + MKS TFT24/28/32 + MKS TFT Wifi, and your Android phone(Iphone will be available soon).
-2. Connect the MKS TFT24/28/32 to the MKS DLC board, using the socket of "AUX-1"
+1. You should get MKS DLC + MKS TFT24/28/32/35 + MKS TFT Wifi, and your Android phone(Iphone will be available soon).
+2. Connect the MKS TFT24/28/32/35 to the MKS DLC board, using the socket of "AUX-1"
 3. Connect the MKS Robin Wifi to the MKS TFT24/28/32, using the socket of "WIFI"
 
 ## Get MKS Laser APP
@@ -20,7 +20,7 @@ Currently supports android devices (android version> 6.0), IOS version will be a
 
 ## How to use
 1. Get ready for the hardware
-2. Get the laser firmware of TFT24/28/32(TFT28 and TFT32 use the same firmware):https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT-laser, extract the relative folder. Copy them to the SD card. You can plug the sdcard into the TFT board and update them.
+2. Get the laser firmware of TFT24/28/32/35(TFT28 and TFT32 use the same firmware):https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT-laser, extract the relative folder. Copy them to the SD card. You can plug the sdcard into the TFT board and update them.
 3. Config the network of the wifi module.If it is the first time you use the wifi module( or you change the network environment), you should config your router(or other hot pots) information first. There are 2 methods to config:
 
   > a. Edit the network infomation on the file of "mks_config.txt", modify the following options:
